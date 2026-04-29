@@ -1,0 +1,80 @@
+/* --- Modern Component Enhancements --- */
+
+/* Product Cards */
+.product-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid transparent !important;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-lg) !important;
+  border-color: var(--primary-light) !important;
+}
+
+.product-card .btn-primary {
+  transition: all 0.2s ease;
+}
+
+.product-card:hover .btn-primary {
+  background: var(--primary-dark);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+/* Sidebar & List Groups */
+.list-group-item-action.active {
+  background: var(--gradient-primary) !important;
+  border-color: transparent !important;
+}
+
+.sticky-top {
+  z-index: 1020;
+}
+
+/* Buttons */
+.btn-white {
+  background-color: var(--white);
+  color: var(--dark);
+}
+
+.btn-white:hover {
+  background-color: var(--gray-100);
+}
+
+.btn-primary-light {
+  background-color: var(--primary-light);
+  color: var(--primary);
+  border: none;
+}
+
+.btn-primary-light:hover {
+  background-color: #cbdcfc;
+}
+
+/* Utilities */
+.bg-primary-light { background-color: var(--primary-light); }
+.bg-success-subtle { background-color: #dcfce7; }
+.bg-warning-subtle { background-color: #fef3c7; }
+.bg-danger-subtle { background-color: #fee2e2; }
+.bg-info-subtle { background-color: #e0f2fe; }
+.bg-secondary-subtle { background-color: #f1f5f9; }
+
+.truncate-text {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.min-vh-50 { min-height: 50vh; }
+
+/* Transitions */
+.page-transition-enter {
+  opacity: 0;
+  transform: translateY(10px);
+}
+.page-transition-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms, transform 300ms;
+}

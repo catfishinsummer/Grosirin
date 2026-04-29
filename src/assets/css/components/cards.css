@@ -1,0 +1,50 @@
+/* ============================================================
+   cards.css - Card & Stat-Card Components
+   Grosirin E-Commerce
+   ============================================================ */
+
+/* --- Generic Card --- */
+.card {
+  border: none;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  transition: transform .2s ease, box-shadow .2s ease;
+  overflow: hidden;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  background: linear-gradient(135deg, #e8eaf6 0%, #c5cae9 100%);
+}
+
+/* --- Stat Card (Admin Dashboard) --- */
+.stat-card {
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+.stat-card::after {
+  content: '';
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .15);
+}
+.stat-card .stat-icon  { font-size: 2.5rem; opacity: .8; }
+.stat-card .stat-value { font-size: 1.8rem; font-weight: 800; }
+.stat-card .stat-label { font-size: .85rem; opacity: .85; }
+
+/* Gradient variants */
+.stat-card.bg-1 { background: linear-gradient(135deg, #667eea, #764ba2); }
+.stat-card.bg-2 { background: linear-gradient(135deg, #f093fb, #f5576c); }
+.stat-card.bg-3 { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+.stat-card.bg-4 { background: linear-gradient(135deg, #43e97b, #38f9d7); }

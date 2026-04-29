@@ -1,0 +1,20 @@
+/* ============================================================
+   responsive.css - Media Queries / Responsive Overrides
+   Grosirin E-Commerce
+   ============================================================ */
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 3rem 0;
+  }
+  .hero-section h1 {
+    font-size: 1.8rem;
+  }
+  .stat-card .stat-value {
+    font-size: 1.4rem;
+  }
+  .card-img-top,
+  .product-img-placeholder {
+    height: 150px;
+  }
+}

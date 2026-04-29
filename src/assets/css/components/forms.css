@@ -1,0 +1,19 @@
+/* ============================================================
+   forms.css - Form Controls & Auth Card
+   Grosirin E-Commerce
+   ============================================================ */
+
+/* Focus ring */
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--primary-light);
+  box-shadow: 0 0 0 .2rem rgba(26, 115, 232, .15);
+}
+
+/* Auth form card (login / register) */
+.auth-card {
+  max-width: 460px;
+  margin: 3rem auto;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}

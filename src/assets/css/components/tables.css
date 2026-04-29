@@ -1,0 +1,17 @@
+/* ============================================================
+   tables.css - Table Styling
+   Grosirin E-Commerce
+   ============================================================ */
+
+.table-modern {
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.table-modern thead {
+  background: var(--gradient-primary);
+  color: white;
+}
+.table-modern th {
+  font-weight: 600;
+  border: none;
+}

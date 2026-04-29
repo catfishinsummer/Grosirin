@@ -1,0 +1,43 @@
+/* ============================================================
+   style.css - Main Entry Point
+   Grosirin E-Commerce - Sertifikasi LSP BNSP
+   
+   Struktur CSS:
+   ├── variables.css      → Design tokens & CSS variables
+   ├── base.css           → Typography, body, global resets
+   ├── components/
+   │   ├── cards.css      → Card & stat-card components
+   │   ├── buttons.css    → Custom button styles
+   │   ├── forms.css      → Form controls & auth card
+   │   ├── badges.css     → Status badges & toasts
+   │   └── tables.css     → Table styling
+   ├── pages/
+   │   ├── hero.css       → Homepage hero section
+   │   ├── products.css   → Product cards & category pills
+   │   ├── cart.css       → Cart & checkout page
+   │   └── admin.css      → Admin panel styles
+   └── responsive.css     → Media queries
+   ============================================================ */
+
+/* 1. Design Tokens */
+@import url('variables.css');
+
+/* 2. Base / Global */
+@import url('base.css');
+
+/* 3. Reusable Components */
+@import url('components/cards.css');
+@import url('components/buttons.css');
+@import url('components/forms.css');
+@import url('components/badges.css');
+@import url('components/tables.css');
+@import url('components/custom.css');
+
+/* 4. Page-Specific */
+@import url('pages/hero.css');
+@import url('pages/products.css');
+@import url('pages/cart.css');
+@import url('pages/admin.css');
+
+/* 5. Responsive Overrides (always last) */
+@import url('responsive.css');

@@ -1,0 +1,12 @@
+/* ============================================================
+   cart.css - Cart & Checkout Page Styles
+   Grosirin E-Commerce
+   ============================================================ */
+
+.cart-item {
+  border-bottom: 1px solid #eee;
+  padding: 1rem 0;
+}
+.cart-item:last-child {
+  border-bottom: none;
+}

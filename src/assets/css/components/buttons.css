@@ -1,0 +1,35 @@
+/* ============================================================
+   buttons.css - Custom Button Styles
+   Grosirin E-Commerce
+   ============================================================ */
+
+.btn-primary {
+  background: var(--gradient-primary);
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all .2s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(26, 115, 232, .4);
+}
+
+.btn-warning {
+  font-weight: 600;
+}
+
+/* Add-to-cart button */
+.btn-cart {
+  background: var(--secondary);
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all .2s ease;
+}
+.btn-cart:hover {
+  background: var(--secondary-light);
+  color: white;
+  transform: translateY(-1px);
+}
